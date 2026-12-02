@@ -1,0 +1,7 @@
+[sqlfluff]
+dialect = snowflake
+max_line_length = 140
+exclude_rules = RF04, LT09, CP03, ST06, AM04
+
+[sqlfluff:indentation]
+tab_space_size = 4
